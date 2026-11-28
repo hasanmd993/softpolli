@@ -9,9 +9,9 @@
           
           <div class="relative z-20 max-w-[92%] xl:max-w-[85%] mx-auto px-6 w-full">
             <div class="max-w-2xl">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/40 text-brand-light text-xs font-bold uppercase tracking-wider mb-5">
-                <i class="fa-solid fa-code"></i> Software Solutions
-              </span>
+              <p class="text-brand-light text-xs font-bold uppercase tracking-[0.2em] mb-4">
+                Software Solutions
+              </p>
               <h1 class="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.1] mb-6">
                 Smart Software <span class="text-brand">Solutions</span> For Modern Businesses
               </h1>
@@ -37,9 +37,9 @@
           
           <div class="relative z-20 max-w-[92%] xl:max-w-[85%] mx-auto px-6 w-full">
             <div class="max-w-2xl">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/40 text-brand-light text-xs font-bold uppercase tracking-wider mb-5">
-                <i class="fa-solid fa-laptop-code"></i> Web Engineering
-              </span>
+              <p class="text-brand-light text-xs font-bold uppercase tracking-[0.2em] mb-4">
+                Web Engineering
+              </p>
               <h1 class="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.1] mb-6">
                 Powerful Web <span class="text-brand">Applications</span> Built For Scale
               </h1>
@@ -65,9 +65,9 @@
           
           <div class="relative z-20 max-w-[92%] xl:max-w-[85%] mx-auto px-6 w-full">
             <div class="max-w-2xl">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/40 text-brand-light text-xs font-bold uppercase tracking-wider mb-5">
-                <i class="fa-solid fa-cart-shopping"></i> E-Commerce & POS
-              </span>
+              <p class="text-brand-light text-xs font-bold uppercase tracking-[0.2em] mb-4">
+                E-Commerce &amp; POS
+              </p>
               <h1 class="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.1] mb-6">
                 Grow Your <span class="text-brand">Online Business</span> With Modern Tech
               </h1>
@@ -128,7 +128,7 @@ onMounted(() => {
       speed: 1000,
       loop: true,
       autoplay: {
-        delay: 6000,
+        delay: 10000,
         disableOnInteraction: false,
       },
       navigation: {

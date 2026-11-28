@@ -27,7 +27,8 @@
           <div
             v-for="service in services"
             :key="service.id"
-            class="rounded-3xl border border-slate-100 overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group bg-slate-50/50"
+            :id="service.slug"
+            class="rounded-xl border border-slate-200 overflow-hidden transition-colors flex flex-col justify-between group bg-slate-50/50 scroll-mt-24"
           >
             <div>
               <div class="h-48 overflow-hidden relative">
@@ -50,7 +51,7 @@
 
             <div class="p-8 pt-0">
               <Link
-                href="/contact"
+                :href="`/contact?service=${encodeURIComponent(service.title)}`"
                 class="inline-flex items-center gap-2 text-xs font-bold text-brand hover:translate-x-1 transition-transform"
               >
                 Inquire About Service <i class="fa-solid fa-arrow-right text-[10px]"></i>

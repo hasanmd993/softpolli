@@ -125,14 +125,4 @@ class PageController extends Controller
             'relatedPosts' => $relatedPosts,
         ]);
     }
-
-    /**
-     * Render the Contact & Dynamic Quote Estimator page.
-     */
-    public function contact(): Response
-    {
-        return Inertia::render('Contact', [
-            'services' => Service::where('is_active', true)->orderBy('sort_order')->get(),
-        ]);
-    }
 }

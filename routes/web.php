@@ -31,7 +31,11 @@ Route::get('/portfolio/{slug}', [PageController::class, 'portfolioProject'])->na
 Route::get('/pricing', [PageController::class, 'pricing'])->name('pricing');
 Route::get('/blog', [PageController::class, 'blog'])->name('blog');
 Route::get('/blog/{slug}', [PageController::class, 'blogPost'])->name('blog.show');
-Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::get('/contact', function (\Illuminate\Http\Request $request) {
+    $query = $request->getQueryString();
+
+    return redirect('/' . ($query ? '?' . $query : '') . '#contact');
+})->name('contact');
 Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
 
 // Dynamic Form Submissions

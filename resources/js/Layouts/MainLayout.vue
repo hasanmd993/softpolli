@@ -1,32 +1,5 @@
 <template>
   <div class="min-h-screen flex flex-col bg-white text-navy-900 font-sans selection:bg-brand selection:text-white">
-    <!-- ============ TOP BAR ============ -->
-    <div class="hidden md:block bg-navy-950 text-white/80 text-xs border-b border-white/5">
-      <div class="max-w-[92%] mx-auto px-6 flex items-center justify-between h-11">
-        <div class="flex items-center gap-6">
-          <span class="flex items-center gap-2">
-            <i class="fa-solid fa-location-dot text-brand"></i>
-            {{ settings.office_address || '2B/4 Ring Road, Shyamoli, Dhaka' }}
-          </span>
-          <span class="flex items-center gap-2">
-            <i class="fa-regular fa-clock text-brand"></i>
-            {{ settings.business_hours || 'Sat to Thursday: 8:00 am - 7:00 pm' }}
-          </span>
-        </div>
-        <div class="flex items-center gap-6">
-          <Link href="/pricing" class="flex items-center gap-2 hover:text-white transition">
-            <i class="fa-solid fa-tag text-brand"></i> Pricing
-          </Link>
-          <Link href="/contact" class="flex items-center gap-2 hover:text-white transition">
-            <i class="fa-solid fa-headset text-brand"></i> Support
-          </Link>
-          <span class="flex items-center gap-2 text-slate-400">
-            <i class="fa-solid fa-globe text-brand"></i> EN
-          </span>
-        </div>
-      </div>
-    </div>
-
     <!-- ============ HEADER / STICKY NAV ============ -->
     <header class="sticky top-0 z-50 bg-[#EEF0F4]/90 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
       <div class="max-w-[95%] mx-auto px-6 flex items-center justify-between h-20">
@@ -56,15 +29,14 @@
           <Link href="/blog" class="transition py-1" :class="isActive('/blog') ? 'text-brand border-b-2 border-brand' : 'hover:text-brand text-navy-900'">
             Blog
           </Link>
-          <Link href="/contact" class="transition py-1" :class="isActive('/contact') ? 'text-brand border-b-2 border-brand' : 'hover:text-brand text-navy-900'">
+          <Link href="/#contact" class="transition py-1 hover:text-brand text-navy-900">
             Contact
           </Link>
         </nav>
 
         <!-- CTA & Mobile Trigger -->
         <div class="flex items-center gap-4">
-          <Link href="/contact" class="hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brand-light text-white text-xs xl:text-sm font-bold px-5 xl:px-7 py-3 rounded-full shadow-md shadow-brand/20 transition transform hover:-translate-y-0.5">
-            <i class="fa-solid fa-paper-plane text-xs"></i>
+          <Link href="/#contact" class="hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brand-light text-white text-xs xl:text-sm font-bold px-5 xl:px-6 py-2.5 rounded-lg transition">
             Get In Touch
           </Link>
           <button @click="mobileMenuOpen = !mobileMenuOpen" class="lg:hidden grid place-items-center w-11 h-11 rounded-xl bg-navy-900 text-white hover:bg-navy-800 transition" aria-label="Toggle menu">
@@ -83,8 +55,8 @@
             <Link href="/pricing" @click="mobileMenuOpen = false" class="py-2 border-b border-slate-100" :class="isActive('/pricing') ? 'text-brand font-bold' : 'text-navy-900'">Pricing Plans</Link>
             <Link href="/about" @click="mobileMenuOpen = false" class="py-2 border-b border-slate-100" :class="isActive('/about') ? 'text-brand font-bold' : 'text-navy-900'">About Us</Link>
             <Link href="/blog" @click="mobileMenuOpen = false" class="py-2 border-b border-slate-100" :class="isActive('/blog') ? 'text-brand font-bold' : 'text-navy-900'">Tech Blog</Link>
-            <Link href="/contact" @click="mobileMenuOpen = false" class="py-2 border-b border-slate-100" :class="isActive('/contact') ? 'text-brand font-bold' : 'text-navy-900'">Contact Us</Link>
-            <Link href="/contact" @click="mobileMenuOpen = false" class="mt-2 inline-flex justify-center items-center gap-2 bg-brand text-white font-bold px-6 py-3.5 rounded-full shadow-lg">
+            <Link href="/#contact" @click="mobileMenuOpen = false" class="py-2 border-b border-slate-100 text-navy-900">Contact Us</Link>
+            <Link href="/#contact" @click="mobileMenuOpen = false" class="mt-2 inline-flex justify-center items-center gap-2 bg-brand text-white font-bold px-6 py-3 rounded-lg">
               Get In Touch <i class="fa-solid fa-arrow-right text-xs"></i>
             </Link>
           </div>
@@ -115,19 +87,6 @@
 
     <!-- ============ FOOTER ============ -->
     <footer class="bg-navy-950 text-white/70 border-t border-white/5">
-      <!-- Call to Action Banner -->
-      <div class="bg-navy-900/80 border-b border-slate-800 py-12">
-        <div class="max-w-[92%] xl:max-w-[85%] mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <span class="text-xs font-bold text-brand uppercase tracking-widest">Ready to Elevate Your Business?</span>
-            <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Let's build scalable software together.</h3>
-          </div>
-          <Link href="/contact" class="inline-flex items-center gap-3 bg-brand hover:bg-brand-light text-white font-bold text-xs tracking-wider px-8 py-4 rounded-full uppercase transition shadow-lg shadow-brand/25">
-            <i class="fa-solid fa-headset text-base"></i> Let's Talk
-          </Link>
-        </div>
-      </div>
-
       <!-- Main Footer Columns -->
       <div class="max-w-[92%] xl:max-w-[85%] mx-auto px-6 py-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 border-b border-slate-800/80">
         <!-- Col 1: Brand Info -->
@@ -173,7 +132,7 @@
             <li><Link href="/portfolio" class="hover:text-brand transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-brand"></i> Client Portfolio</Link></li>
             <li><Link href="/pricing" class="hover:text-brand transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-brand"></i> Transparent Pricing</Link></li>
             <li><Link href="/blog" class="hover:text-brand transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-brand"></i> Technology Blog</Link></li>
-            <li><Link href="/contact" class="hover:text-brand transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-brand"></i> Get A Free Estimate</Link></li>
+            <li><Link href="/#contact" class="hover:text-brand transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-brand"></i> Get A Free Estimate</Link></li>
           </ul>
         </div>
 

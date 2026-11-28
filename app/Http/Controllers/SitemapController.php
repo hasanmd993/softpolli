@@ -22,7 +22,6 @@ class SitemapController extends Controller
             ['loc' => $baseUrl . '/portfolio', 'changefreq' => 'weekly', 'priority' => '0.9'],
             ['loc' => $baseUrl . '/pricing', 'changefreq' => 'weekly', 'priority' => '0.8'],
             ['loc' => $baseUrl . '/blog', 'changefreq' => 'daily', 'priority' => '0.9'],
-            ['loc' => $baseUrl . '/contact', 'changefreq' => 'monthly', 'priority' => '0.7'],
         ];
 
         $blogPosts = BlogPost::where('is_published', true)->latest('updated_at')->get();

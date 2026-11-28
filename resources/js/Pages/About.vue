@@ -5,9 +5,9 @@
     <!-- ============ ABOUT HERO ============ -->
     <section class="bg-navy-950 text-white py-20 relative overflow-hidden">
       <div class="max-w-[92%] xl:max-w-[85%] mx-auto px-6 relative z-10 text-center">
-        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/40 text-brand-light text-xs font-bold uppercase tracking-wider mb-5">
-          <i class="fa-solid fa-users"></i> Who We Are
-        </span>
+        <p class="text-brand-light text-xs font-bold uppercase tracking-[0.2em] mb-4">
+          Who We Are
+        </p>
         <h1 class="text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-6 max-w-3xl mx-auto">
           Engineering Tomorrow's Software with <span class="text-brand">Integrity & Precision</span>
         </h1>
@@ -42,25 +42,25 @@
 
           <div class="grid grid-cols-3 gap-6 pt-8 mt-8 border-t border-slate-100 text-center sm:text-left">
             <div>
-              <span class="text-3xl sm:text-4xl font-extrabold text-brand block">11+</span>
-              <span class="text-xs text-slate-500 font-medium">Global Clients</span>
+              <span class="text-3xl sm:text-4xl font-extrabold text-brand block">15+</span>
+              <span class="text-xs text-slate-500 font-medium">Systems Delivered</span>
             </div>
             <div>
-              <span class="text-3xl sm:text-4xl font-extrabold text-navy-900 block">14+</span>
-              <span class="text-xs text-slate-500 font-medium">Live Systems</span>
+              <span class="text-3xl sm:text-4xl font-extrabold text-navy-900 block">2025</span>
+              <span class="text-xs text-slate-500 font-medium">Founded in Dhaka</span>
             </div>
             <div>
-              <span class="text-3xl sm:text-4xl font-extrabold text-brand block">99%</span>
-              <span class="text-xs text-slate-500 font-medium">Uptime Guarantee</span>
+              <span class="text-3xl sm:text-4xl font-extrabold text-brand block">100%</span>
+              <span class="text-xs text-slate-500 font-medium">Code Ownership</span>
             </div>
           </div>
         </div>
 
         <div class="space-y-6">
-          <div class="rounded-3xl overflow-hidden shadow-2xl h-[340px]">
+          <div class="rounded-xl overflow-hidden border border-slate-200 h-[340px]">
             <img src="/images/happymeeting.jpg" alt="SoftPolli Team Collaboration" class="w-full h-full object-cover" />
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 flex items-center gap-4">
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-4">
             <div class="w-12 h-12 rounded-xl bg-brand text-white flex items-center justify-center shrink-0 text-xl">
               <i class="fa-solid fa-handshake"></i>
             </div>

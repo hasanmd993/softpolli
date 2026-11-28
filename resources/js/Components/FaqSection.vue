@@ -1,24 +1,16 @@
 <template>
-  <section id="faq" class="py-24 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/70 relative overflow-hidden">
-    <!-- Ambient background decorations -->
-    <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand/5 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-navy-900/5 rounded-full blur-3xl pointer-events-none"></div>
-
+  <section id="faq" class="py-20 bg-slate-50/70 relative overflow-hidden">
     <div class="max-w-[92%] xl:max-w-[85%] mx-auto px-6 relative z-10">
       <!-- Section Header -->
       <div class="max-w-3xl mb-12">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-bold uppercase tracking-wider mb-4">
-          <span class="w-2 h-2 rounded-full bg-brand animate-pulse"></span>
+        <p class="text-brand font-bold tracking-[0.2em] text-xs uppercase mb-3">
           FREQUENTLY ASKED QUESTIONS
-        </div>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-navy-950 tracking-tight leading-tight">
-          Got Questions? <br class="hidden sm:inline" />
-          <span class="bg-gradient-to-r from-brand via-orange-600 to-navy-900 bg-clip-text text-transparent">
-            Everything You Need To Know
-          </span>
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-950 tracking-tight leading-tight">
+          Everything You Need To Know
         </h2>
-        <p class="text-slate-600 text-sm sm:text-base mt-4 leading-relaxed">
-          Clear answers about our agile engineering process, tech stack, SLA warranties, pricing models, and source code ownership.
+        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+          Clear answers about our engineering process, tech stack, pricing models, and source code ownership.
         </p>
       </div>
 

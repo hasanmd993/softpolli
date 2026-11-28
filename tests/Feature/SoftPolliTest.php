@@ -13,12 +13,18 @@ class SoftPolliTest extends TestCase
 
     public function test_all_pages_render_successfully(): void
     {
-        $routes = ['/', '/about', '/services', '/portfolio', '/pricing', '/blog', '/contact'];
+        $routes = ['/', '/about', '/services', '/portfolio', '/pricing', '/blog'];
 
         foreach ($routes as $route) {
             $response = $this->get($route);
             $response->assertStatus(200);
         }
+    }
+
+    public function test_contact_route_redirects_to_home_contact_section(): void
+    {
+        $this->get('/contact')->assertRedirect('/#contact');
+        $this->get('/contact?service=ERP')->assertRedirect('/?service=ERP#contact');
     }
 
     public function test_contact_form_submission_creates_inquiry(): void
